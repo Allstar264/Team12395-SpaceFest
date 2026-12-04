@@ -22,7 +22,7 @@ import org.firstinspires.ftc.teamcode.PedroActions;
 import org.firstinspires.ftc.teamcode.hardware;
 import org.firstinspires.ftc.teamcode.pedro.Constants;
 
-@Autonomous(name = "AutoPath", group = "Autonomous")
+@Autonomous(name = "AutoPathRed", group = "Autonomous")
 public class AutoRed extends LinearOpMode {
 
     public hardware robot = new hardware();
